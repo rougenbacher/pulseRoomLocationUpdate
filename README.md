@@ -184,9 +184,4 @@ pulseRoomLocationUpdate/
 ├── .env.example          # Example environment file
 ├── .env                  # Your configuration (create this)
 ├── README.md             # This file
-└── rooms_*.csv           # Generated room export files
-```
-
-## License
-
-Internal use only.
+└── rooms_*.csv           # Generated room export 
